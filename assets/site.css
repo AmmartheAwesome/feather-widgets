@@ -218,6 +218,36 @@ footer.foot p { margin: 4px 0; color: var(--faint); max-width: 90ch; }
 .doc th { font-weight: 600; font-size: 14px; color: var(--ink); background: rgba(238, 242, 246, 0.04); }
 .doc tr:last-child td { border-bottom: 0; }
 
+/* the comparison page (2026-12-02): Feather's column is lit, every other cell keeps its source */
+.cmp { max-width: 1040px; }
+.cmp h1, .cmp h2 { text-wrap: balance; }
+.cmp .lede { font-size: 19px; line-height: 1.55; color: #DCE2E9; max-width: 62ch; margin: 0 0 20px; }
+.cmp .by { color: var(--faint); font-size: 14.5px; margin: 0 0 28px; max-width: 72ch; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #8EF0C4; color: #0B0B0D;
+  font-weight: 600; font-size: 16px; text-decoration: none; transition: scale .1s var(--ease); -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.btn:active { scale: .97; }
+.btn:hover { color: #0B0B0D; }
+@media (hover: hover) and (pointer: fine) { .btn:hover { filter: brightness(1.06); } }
+.cmp .wins { list-style: none; padding: 0; margin: 40px 0 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
+.cmp .wins li { margin: 0; background: var(--raise); border-radius: 10px; padding: 20px 22px 18px; }
+.wins h3 { margin: 0 0 6px; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); text-wrap: balance; }
+.wins p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.5; text-wrap: pretty; }
+.vs { margin-top: 18px; mask-image: none; }
+.vs table { min-width: 860px; font-size: 14.5px; }
+.vs th[scope="row"] { font-weight: 500; color: var(--ink); background: var(--deep); position: sticky; left: 0; z-index: 1; min-width: 150px; }
+.vs thead th:first-child { position: sticky; left: 0; z-index: 2; background: var(--deep); }
+@media (max-width: 640px) { .vs th[scope="row"] { min-width: 112px; max-width: 112px; font-size: 13.5px; } }
+.vs .us { background: rgba(142, 240, 196, 0.07); color: var(--ink); }
+.vs thead .us { color: #8EF0C4; background: rgba(142, 240, 196, 0.12); }
+.vs td { color: #C9D1DA; }
+.vs sup a { text-decoration: none; font-size: 12px; }
+.alts { padding-left: 22px; }
+.alts li { margin: 10px 0; }
+.end { margin: 48px 0 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.end p { margin: 0; color: var(--muted); font-size: 15px; }
+.src li { font-size: 14.5px; color: var(--muted); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
 /* Lenis */
 html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
